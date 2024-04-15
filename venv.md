@@ -23,5 +23,7 @@ pip install pyaudio
 
 pip install pyttsx3
 
+pip install prettytable
+
 
 
