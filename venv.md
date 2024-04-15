@@ -27,5 +27,7 @@ pip install prettytable
 
 pip install git+https://github.com/WISEPLAT/backtrader_moexalgo.git
 
+pip install textual
+
 
 
