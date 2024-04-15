@@ -13,4 +13,7 @@ git clone https://github.com/cia76/MarketPy.git
 
 pip install pytz
 
+git clone https://github.com/cia76/QuikPy.git
+
+
 
