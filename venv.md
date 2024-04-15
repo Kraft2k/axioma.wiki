@@ -25,5 +25,7 @@ pip install pyttsx3
 
 pip install prettytable
 
+pip install git+https://github.com/WISEPLAT/backtrader_moexalgo.git
+
 
 
