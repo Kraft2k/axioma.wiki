@@ -17,5 +17,9 @@ git clone https://github.com/cia76/QuikPy.git
 
 pip install moexalgo
 
+pip install vosk
+
+pip install pyaudio
+
 
 
