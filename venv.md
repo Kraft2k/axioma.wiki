@@ -21,5 +21,7 @@ pip install vosk
 
 pip install pyaudio
 
+pip install pyttsx3
+
 
 
