@@ -29,5 +29,11 @@ pip install git+https://github.com/WISEPLAT/backtrader_moexalgo.git
 
 pip install textual
 
+Установка Hypervisor
+
+
+pip install pipenv
+
+pipenv install
 
 
