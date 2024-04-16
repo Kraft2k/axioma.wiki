@@ -31,10 +31,13 @@ pip install textual
 
 Установка Hypervisor
 
-
 pip install pipenv
 
+распаковка контейнера
+
 pipenv install
+
+запуск виртуальной среду
 
 pipenv shell
 
